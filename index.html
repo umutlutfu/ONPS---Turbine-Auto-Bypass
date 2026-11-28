@@ -555,13 +555,13 @@
             let maxA = parseFloat(turbineAMaxInput.value);
             if (isNaN(maxA) || maxA <= 0) {
                 maxA = 750;
-                turbineAMaxInput.value = 750;
+                turbineAMaxInput.value = 762;
             }
 
             let maxB = parseFloat(turbineBMaxInput.value);
             if (isNaN(maxB) || maxB <= 0) {
                 maxB = 750;
-                turbineBMaxInput.value = 750;
+                turbineBMaxInput.value = 762;
             }
 
             const activeMaxA = (currentTurbineMode === 'dual' || currentTurbineMode === 'singleA') ? maxA : 0;
